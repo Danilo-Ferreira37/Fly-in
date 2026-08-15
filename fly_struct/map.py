@@ -253,7 +253,7 @@ class Map:
 
                 d.in_connec = False
                 d.already_wait = False
-                print(f"{d.id}-{d.current_hub.name}", end=" ")
+                print(f"{d.id}-{d.current_hub.name} {d.current_hub.qnty_drones/d.current_hub.max_drones}", end=" ")
                 continue
 
             if d.in_connec and not self.drone_can_advance_hub(d):
