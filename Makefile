@@ -41,7 +41,7 @@ help:
 	@echo "\033[35mAvailable Make commands:\033[0m"
 	@echo ""
 	@echo "\033[33minstall\033[0m      Install project dependencies."
-	@echo "\033[33mrun\033[0m          Execute the main script project (e.g., via Python interpreter)."
+	@echo "\033[33mrun\033[0m          Execute the main script project."
 	@echo "\033[33mdebug\033[0m        Run the main script in debug mode using Python’s built-in debugger (e.g., pdb)."
 	@echo "\033[33mclean\033[0m        Remove temporary files or caches (e.g., __pycache__, .mypy_cache) to keep the project environment clean."
 	@echo "\033[33mfclean\033[0m       Remove all temporary files, caches, output directory and also delete the virtual environment."
