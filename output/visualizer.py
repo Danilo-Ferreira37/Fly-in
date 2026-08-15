@@ -38,14 +38,16 @@ class Visualizer:
         s.scale = 150
         s.radius = 60
 
-        if theme == "Flying in the Sky":
+        if "Flying in the Sky" in theme:
             s.img_bckg_drone = ("output/nuvens.png", "output/drone.png")
             s.connec_color = s.parse_color("gray")
             s.text_color = s.parse_color("black")
+            pygame.display.set_caption("Flying in the Sky")
         else:
             s.img_bckg_drone = ("output/space.png", "output/ovni.png")
             s.connec_color = s.parse_color("green")
             s.text_color = s.parse_color("white")
+            pygame.display.set_caption("Space Travel")
 
         s.background = pygame.image.load(s.img_bckg_drone[0])
         s.background = pygame.transform.scale(s.background, (width, height))
@@ -57,7 +59,6 @@ class Visualizer:
         s.screen = pygame.display.set_mode((width, height))
         s.clock = pygame.time.Clock()
 
-        pygame.display.set_caption(theme)
 
     def handle_events(s) -> None:
         """
