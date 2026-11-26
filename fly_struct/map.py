@@ -157,7 +157,6 @@ class Map:
             (0, 0, self.start_hub, [])
             ]
         parent: dict[Hub, Hub | None] = {self.start_hub: None}
-
         if blocked_hub:
             true_zone = blocked_hub.zone
             blocked_hub.zone = TypeZone.BLOCKED.value
@@ -168,10 +167,8 @@ class Map:
 
             if current.end:
                 break
-
             if cost > dist[current]:
                 continue
-
             for neighbor in current.next:
                 if neighbor in current_path:
                     continue
@@ -191,7 +188,6 @@ class Map:
 
         if blocked_hub:
             blocked_hub.zone = true_zone
-
         hub: Hub | None = self.end_hub
         hub_path = []
         while hub:
